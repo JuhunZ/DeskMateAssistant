@@ -1,0 +1,1 @@
+pipecat-ai[local,whisper,silero]==1.18.0
